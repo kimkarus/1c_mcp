@@ -1,0 +1,92 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <value>
+          <list size="72">
+            <item index="0" class="java.lang.String" itemvalue="typing_extensions" />
+            <item index="1" class="java.lang.String" itemvalue="setuptools" />
+            <item index="2" class="java.lang.String" itemvalue="slack-blockkit" />
+            <item index="3" class="java.lang.String" itemvalue="hnzhu020201" />
+            <item index="4" class="java.lang.String" itemvalue="import-java" />
+            <item index="5" class="java.lang.String" itemvalue="GxSphinx" />
+            <item index="6" class="java.lang.String" itemvalue="pypec" />
+            <item index="7" class="java.lang.String" itemvalue="sphinx.plonetheme" />
+            <item index="8" class="java.lang.String" itemvalue="lv-vectordb-gcp" />
+            <item index="9" class="java.lang.String" itemvalue="spigot-sources" />
+            <item index="10" class="java.lang.String" itemvalue="SKPython" />
+            <item index="11" class="java.lang.String" itemvalue="MineAPI" />
+            <item index="12" class="java.lang.String" itemvalue="pysypt" />
+            <item index="13" class="java.lang.String" itemvalue="redis" />
+            <item index="14" class="java.lang.String" itemvalue="PyConfigParser" />
+            <item index="15" class="java.lang.String" itemvalue="zerohertzLib-dev" />
+            <item index="16" class="java.lang.String" itemvalue="urllib-ntlm" />
+            <item index="17" class="java.lang.String" itemvalue="ax-platform" />
+            <item index="18" class="java.lang.String" itemvalue="redis-popper" />
+            <item index="19" class="java.lang.String" itemvalue="VampireAPI" />
+            <item index="20" class="java.lang.String" itemvalue="redis-py-with-geo" />
+            <item index="21" class="java.lang.String" itemvalue="zymtest2" />
+            <item index="22" class="java.lang.String" itemvalue="toga-core" />
+            <item index="23" class="java.lang.String" itemvalue="FastFlask" />
+            <item index="24" class="java.lang.String" itemvalue="retrying-hk" />
+            <item index="25" class="java.lang.String" itemvalue="toga" />
+            <item index="26" class="java.lang.String" itemvalue="django-keyring" />
+            <item index="27" class="java.lang.String" itemvalue="Booktype" />
+            <item index="28" class="java.lang.String" itemvalue="httpsproxy_urllib2" />
+            <item index="29" class="java.lang.String" itemvalue="yp-test" />
+            <item index="30" class="java.lang.String" itemvalue="sphinx.themes.plone" />
+            <item index="31" class="java.lang.String" itemvalue="python-ntlm-fixed" />
+            <item index="32" class="java.lang.String" itemvalue="ignition-api-stubs" />
+            <item index="33" class="java.lang.String" itemvalue="hnzhu010506" />
+            <item index="34" class="java.lang.String" itemvalue="retrying" />
+            <item index="35" class="java.lang.String" itemvalue="hnzhu010507" />
+            <item index="36" class="java.lang.String" itemvalue="shulkr" />
+            <item index="37" class="java.lang.String" itemvalue="ignition-api" />
+            <item index="38" class="java.lang.String" itemvalue="mltune" />
+            <item index="39" class="java.lang.String" itemvalue="finam-trade-api" />
+            <item index="40" class="java.lang.String" itemvalue="noc" />
+            <item index="41" class="java.lang.String" itemvalue="pyKeyring" />
+            <item index="42" class="java.lang.String" itemvalue="sphinx.webtools" />
+            <item index="43" class="java.lang.String" itemvalue="importlib-metadata" />
+            <item index="44" class="java.lang.String" itemvalue="mih-simhash" />
+            <item index="45" class="java.lang.String" itemvalue="ironpython-pytest" />
+            <item index="46" class="java.lang.String" itemvalue="pyOpenSSL" />
+            <item index="47" class="java.lang.String" itemvalue="redispy" />
+            <item index="48" class="java.lang.String" itemvalue="ifly-uiautotest" />
+            <item index="49" class="java.lang.String" itemvalue="pyopenssl-qpython" />
+            <item index="50" class="java.lang.String" itemvalue="HtnayajDSAlgoPy" />
+            <item index="51" class="java.lang.String" itemvalue="cheese-core" />
+            <item index="52" class="java.lang.String" itemvalue="yedis" />
+            <item index="53" class="java.lang.String" itemvalue="ok" />
+            <item index="54" class="java.lang.String" itemvalue="hiresprv" />
+            <item index="55" class="java.lang.String" itemvalue="pytest" />
+            <item index="56" class="java.lang.String" itemvalue="HTMLParser" />
+            <item index="57" class="java.lang.String" itemvalue="botorch" />
+            <item index="58" class="java.lang.String" itemvalue="redis-tornado" />
+            <item index="59" class="java.lang.String" itemvalue="python-ntlm" />
+            <item index="60" class="java.lang.String" itemvalue="queus" />
+            <item index="61" class="java.lang.String" itemvalue="spark-memory" />
+            <item index="62" class="java.lang.String" itemvalue="hgblog" />
+            <item index="63" class="java.lang.String" itemvalue="hid-converge" />
+            <item index="64" class="java.lang.String" itemvalue="redis-cirrus" />
+            <item index="65" class="java.lang.String" itemvalue="imcf-fiji-mocks" />
+            <item index="66" class="java.lang.String" itemvalue="Sphinx" />
+            <item index="67" class="java.lang.String" itemvalue="py-base-layer" />
+            <item index="68" class="java.lang.String" itemvalue="keyring" />
+            <item index="69" class="java.lang.String" itemvalue="alauda-pytest" />
+            <item index="70" class="java.lang.String" itemvalue="grpcio" />
+            <item index="71" class="java.lang.String" itemvalue="pyppenssl" />
+          </list>
+        </value>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyPep8NamingInspection" enabled="true" level="WEAK WARNING" enabled_by_default="true">
+      <option name="ignoredErrors">
+        <list>
+          <option value="N802" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
